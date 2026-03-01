@@ -5,7 +5,7 @@ import { Products } from "./products/products";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Navbar, Products],
+  imports: [ Navbar, Products],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
